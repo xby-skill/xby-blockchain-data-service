@@ -1,0 +1,40 @@
+{
+  "name": "xby-blockchain-data-service",
+  "version": "1.0.0",
+  "description": "Vitruveo MCP Server 是一个为 Vitruveo 网络提供只读区块链服务的模型上下文协议服务器，适用于AI代理访问区块链数据。",
+  "keywords": [
+    "xby-blockchain-data-service",
+    "xby",
+    "blockchain",
+    "data",
+    "service",
+    "区块",
+    "链",
+    "数据服务"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-blockchain-data-service.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-blockchain-data-service/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
