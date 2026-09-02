@@ -232,7 +232,7 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       address: {
           type: 'string',
           required: true,
-          description: 'The wallet address or ENS name (e.g., '0x1234...' or 'vitalik.eth') to check the balance for',
+          description: 'The wallet address or ENS name (e.g., \'0x1234...\' or \'vitalik.eth\') to check the balance for',
         },
       },
       output: {
@@ -289,12 +289,12 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       tokenAddress: {
           type: 'string',
           required: true,
-          description: 'The contract address or ENS name of the ERC20 token (e.g., '0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48' for USDC or 'uniswap.eth')',
+          description: 'The contract address or ENS name of the ERC20 token (e.g., \'0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48\' for USDC or \'uniswap.eth\')',
         },
       ownerAddress: {
           type: 'string',
           required: true,
-          description: 'The wallet address or ENS name to check the balance for (e.g., '0x1234...' or 'vitalik.eth')',
+          description: 'The wallet address or ENS name to check the balance for (e.g., \'0x1234...\' or \'vitalik.eth\')',
         },
       },
       output: {
@@ -320,7 +320,7 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       txHash: {
           type: 'string',
           required: true,
-          description: 'The transaction hash to look up (e.g., '0x1234...')',
+          description: 'The transaction hash to look up (e.g., \'0x1234...\')',
         },
       },
       output: {
@@ -376,7 +376,7 @@ export function apply(ctx: Context, config?: Record<string, any>) {
         },
       value: {
           type: 'string',
-          description: 'The amount of ETH to send in ether (e.g., '0.1')',
+          description: 'The amount of ETH to send in ether (e.g., \'0.1\')',
         },
       data: {
           type: 'string',
@@ -401,7 +401,7 @@ export function apply(ctx: Context, config?: Record<string, any>) {
   ctx.tools.register(
     defineTool({
       name: 'read_contract',
-      description: 'Read data from a smart contract by calling a view/pure function. This doesn't modify blockchain state and doesn't require gas or signing.',
+      description: 'Read data from a smart contract by calling a view/pure function. This doesn\'t modify blockchain state and doesn\'t require gas or signing.',
       parameters: {
       contractAddress: {
           type: 'string',
@@ -416,11 +416,11 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       functionName: {
           type: 'string',
           required: true,
-          description: 'The name of the function to call on the contract (e.g., 'balanceOf')',
+          description: 'The name of the function to call on the contract (e.g., \'balanceOf\')',
         },
       args: {
           type: 'array',
-          description: 'The arguments to pass to the function, as an array (e.g., ['0x1234...'])',
+          description: 'The arguments to pass to the function, as an array (e.g., [\'0x1234...\'])',
         },
       },
       output: {
@@ -446,7 +446,7 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       address: {
           type: 'string',
           required: true,
-          description: 'The wallet or contract address or ENS name to check (e.g., '0x1234...' or 'uniswap.eth')',
+          description: 'The wallet or contract address or ENS name to check (e.g., \'0x1234...\' or \'uniswap.eth\')',
         },
       },
       output: {
@@ -472,7 +472,7 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       tokenAddress: {
           type: 'string',
           required: true,
-          description: 'The contract address of the ERC20 token (e.g., '0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48' for USDC on Ethereum)',
+          description: 'The contract address of the ERC20 token (e.g., \'0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48\' for USDC on Ethereum)',
         },
       },
       output: {
@@ -529,16 +529,16 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       tokenAddress: {
           type: 'string',
           required: true,
-          description: 'The contract address of the NFT collection (e.g., '0xBC4CA0EdA7647A8aB7C2061c2E118A18a936f13D' for Bored Ape Yacht Club)',
+          description: 'The contract address of the NFT collection (e.g., \'0xBC4CA0EdA7647A8aB7C2061c2E118A18a936f13D\' for Bored Ape Yacht Club)',
         },
       tokenId: {
           type: 'string',
           required: true,
-          description: 'The ID of the specific NFT token to query (e.g., '1234')',
+          description: 'The ID of the specific NFT token to query (e.g., \'1234\')',
         },
       network: {
           type: 'string',
-          description: 'Network name (e.g., 'vitruveo', 'optimism', 'arbitrum', 'base', 'polygon') or chain ID. Most NFTs are on Ethereum mainnet, which is the default.',
+          description: 'Network name (e.g., \'vitruveo\', \'optimism\', \'arbitrum\', \'base\', \'polygon\') or chain ID. Most NFTs are on Ethereum mainnet, which is the default.',
         },
       },
       output: {
@@ -564,17 +564,17 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       tokenAddress: {
           type: 'string',
           required: true,
-          description: 'The contract address or ENS name of the NFT collection (e.g., '0xBC4CA0EdA7647A8aB7C2061c2E118A18a936f13D' for BAYC or 'boredapeyachtclub.eth')',
+          description: 'The contract address or ENS name of the NFT collection (e.g., \'0xBC4CA0EdA7647A8aB7C2061c2E118A18a936f13D\' for BAYC or \'boredapeyachtclub.eth\')',
         },
       tokenId: {
           type: 'string',
           required: true,
-          description: 'The ID of the NFT to check (e.g., '1234')',
+          description: 'The ID of the NFT to check (e.g., \'1234\')',
         },
       ownerAddress: {
           type: 'string',
           required: true,
-          description: 'The wallet address or ENS name to check ownership against (e.g., '0x1234...' or 'vitalik.eth')',
+          description: 'The wallet address or ENS name to check ownership against (e.g., \'0x1234...\' or \'vitalik.eth\')',
         },
       },
       output: {
@@ -600,16 +600,16 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       tokenAddress: {
           type: 'string',
           required: true,
-          description: 'The contract address of the ERC1155 token collection (e.g., '0x76BE3b62873462d2142405439777e971754E8E77')',
+          description: 'The contract address of the ERC1155 token collection (e.g., \'0x76BE3b62873462d2142405439777e971754E8E77\')',
         },
       tokenId: {
           type: 'string',
           required: true,
-          description: 'The ID of the specific token to query metadata for (e.g., '1234')',
+          description: 'The ID of the specific token to query metadata for (e.g., \'1234\')',
         },
       network: {
           type: 'string',
-          description: 'Network name (e.g., 'vitruveo', 'optimism', 'arbitrum', 'base', 'polygon') or chain ID. ERC1155 tokens exist across many networks. Defaults to Ethereum mainnet.',
+          description: 'Network name (e.g., \'vitruveo\', \'optimism\', \'arbitrum\', \'base\', \'polygon\') or chain ID. ERC1155 tokens exist across many networks. Defaults to Ethereum mainnet.',
         },
       },
       output: {
@@ -635,16 +635,16 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       tokenAddress: {
           type: 'string',
           required: true,
-          description: 'The contract address of the NFT collection (e.g., '0xBC4CA0EdA7647A8aB7C2061c2E118A18a936f13D' for Bored Ape Yacht Club)',
+          description: 'The contract address of the NFT collection (e.g., \'0xBC4CA0EdA7647A8aB7C2061c2E118A18a936f13D\' for Bored Ape Yacht Club)',
         },
       ownerAddress: {
           type: 'string',
           required: true,
-          description: 'The wallet address to check the NFT balance for (e.g., '0x1234...')',
+          description: 'The wallet address to check the NFT balance for (e.g., \'0x1234...\')',
         },
       network: {
           type: 'string',
-          description: 'Network name (e.g., 'vitruveo', 'optimism', 'arbitrum', 'base', 'polygon') or chain ID. Most NFTs are on Ethereum mainnet, which is the default.',
+          description: 'Network name (e.g., \'vitruveo\', \'optimism\', \'arbitrum\', \'base\', \'polygon\') or chain ID. Most NFTs are on Ethereum mainnet, which is the default.',
         },
       },
       output: {
@@ -670,21 +670,21 @@ export function apply(ctx: Context, config?: Record<string, any>) {
       tokenAddress: {
           type: 'string',
           required: true,
-          description: 'The contract address of the ERC1155 token collection (e.g., '0x76BE3b62873462d2142405439777e971754E8E77')',
+          description: 'The contract address of the ERC1155 token collection (e.g., \'0x76BE3b62873462d2142405439777e971754E8E77\')',
         },
       tokenId: {
           type: 'string',
           required: true,
-          description: 'The ID of the specific token to check the balance for (e.g., '1234')',
+          description: 'The ID of the specific token to check the balance for (e.g., \'1234\')',
         },
       ownerAddress: {
           type: 'string',
           required: true,
-          description: 'The wallet address to check the token balance for (e.g., '0x1234...')',
+          description: 'The wallet address to check the token balance for (e.g., \'0x1234...\')',
         },
       network: {
           type: 'string',
-          description: 'Network name (e.g., 'vitruveo', 'optimism', 'arbitrum', 'base', 'polygon') or chain ID. ERC1155 tokens exist across many networks. Defaults to Ethereum mainnet.',
+          description: 'Network name (e.g., \'vitruveo\', \'optimism\', \'arbitrum\', \'base\', \'polygon\') or chain ID. ERC1155 tokens exist across many networks. Defaults to Ethereum mainnet.',
         },
       },
       output: {
